@@ -30,7 +30,6 @@ dauup.com, 34191, RESELLER, 4daba13e2b0dfd92
 adform.com, 3317, RESELLER
 adagio.io, 1558, RESELLER
 start.io, 146282053, RESELLER
-yango-ads.com, 322658939, DIRECT
 media.net, 8CUMM4JFW, RESELLER
 sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
 dauup.com, 34142, RESELLER, 4daba13e2b0dfd92
@@ -119,7 +118,6 @@ lijit.com, 558045, RESELLER, fafdf38b16bf6b2b
 improvedigital.com, 2525, RESELLER
 rubiconproject.com, 27969, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 22134, RESELLER, 0bfd66d529a55807
-yandex.com, 322658939, DIRECT
 smartadserver.com, 5450, RESELLER, 060d053dcf45cbf3
 lijit.com, 465542, RESELLER, fafdf38b16bf6b2b
 lijit.com, 551525, RESELLER, fafdf38b16bf6b2b
@@ -691,3 +689,18 @@ bidmachine.io, 1560, RESELLER
 bidmachine.io, 1539, RESELLER
 mobupps.com, c74d97b01eae257e44aa9d5bade97baf33149, RESELLER
 indexexchange.com, 216408, RESELLER, 50b1c356f2c5c8fc
+zmaticoo.com, 5135375, RESELLER
+pubnative.net, 1017356, RESELLER, d641df8625486a7b
+openx.com, 562423374, RESELLER, 6a698e2ec38604c6
+pubnative.net, 1008379, RESELLER, d641df8625486a7b
+video.unrulymedia.com, 158727213, RESELLER, 98c21ef9a666c68b
+tpmn.io, 663, RESELLER
+admanmedia.com, 2411, RESELLER
+pubmatic.com, 165329, RESELLER, 5d62403b186f2ace
+opera.com, pub5865193350528, RESELLER, 55a0c5fd61378de3
+tpmn.io, 664, RESELLER
+spinx.biz, 1373698900, RESELLER
+pubnative.net, 1017792, RESELLER, d641df8625486a7b
+smaato.com, 1100059831, RESELLER, 07bcf65f187117b4
+yango-ads.com, 336397019, DIRECT
+yandex.com, 336397019, DIRECT
