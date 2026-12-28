@@ -1430,3 +1430,5 @@ betweendigital.com, 45656, RESELLER
 pubmatic.com, 163754, RESELLER, 5d62403b186f2ace
 smartadserver.com, 4721-OB, RESELLER, 060d053dcf45cbf3
 themediagrid.com, IRK975, RESELLER, 35d5010d7789b49d
+genieesspv.jp, s29, RESELLER
+triplelift.com, 14860, RESELLER, 6c33edb13117fd86
